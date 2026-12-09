@@ -1,0 +1,61 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    screens: {
+      sm: '480px',
+      md: '768px',
+      lg: '1024px',
+      xl: '1280px',
+      '2xl': '1536px',
+    },
+    extend: {
+      colors: {
+        ink: '#050505',
+        'ink-2': '#111111',
+        'ink-3': '#1B1B1B',
+        line: '#2A2A2A',
+        paper: '#F6F2E9',
+        'signal-yellow': '#F5F000',
+        'hot-pink': '#FF00A8',
+        'electric-cyan': '#00D9FF',
+        'acid-green': '#21ED62',
+        'electric-blue': '#087CF4',
+        'warning-orange': '#FF6438',
+        'muted-grey': '#929292',
+        'danger-red': '#FF2A2A',
+      },
+      fontFamily: {
+        display: ['"Anton"', 'Impact', '"Arial Black"', 'sans-serif'],
+        archivo: ['"Archivo Black"', 'Impact', 'sans-serif'],
+        sans: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+        mono: ['"DM Mono"', 'ui-monospace', 'monospace'],
+      },
+      boxShadow: {
+        'hard-pink': '6px 6px 0 #FF00A8',
+        'hard-cyan': '4px 4px 0 #00D9FF',
+        'hard-cyan-lg': '6px 6px 0 #00D9FF',
+        'hard-yellow': '6px 6px 0 #F5F000',
+        'hard-green': '6px 6px 0 #21ED62',
+        'hard-blue': '6px 6px 0 #087CF4',
+        'hard-orange': '6px 6px 0 #FF6438',
+        'hard-ink': '6px 6px 0 #050505',
+        'hard-ink-lg': '10px 10px 0 #050505',
+        'hard-paper': '6px 6px 0 #F6F2E9',
+      },
+      zIndex: {
+        content: '10',
+        collage: '20',
+        nav: '50',
+        banner: '60',
+        overlays: '70',
+        wipe: '90',
+        toast: '100',
+      },
+    },
+  },
+  plugins: [],
+};

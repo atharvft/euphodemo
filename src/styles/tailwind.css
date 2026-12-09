@@ -1,0 +1,42 @@
+@import '@fontsource/anton/400.css';
+@import '@fontsource/archivo-black/400.css';
+@import '@fontsource/space-grotesk/400.css';
+@import '@fontsource/space-grotesk/500.css';
+@import '@fontsource/space-grotesk/700.css';
+@import '@fontsource/dm-mono/400.css';
+@import '@fontsource/dm-mono/500.css';
+
+@import './tokens.css';
+@import './glitch.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #050505;
+    color: #F6F2E9;
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  /* Custom brutalist scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050505;
+    border-left: 2px solid #2A2A2A;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #F5F000;
+    border: 2px solid #050505;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #FF00A8;
+  }
+}
+

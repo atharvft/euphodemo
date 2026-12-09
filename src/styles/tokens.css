@@ -1,0 +1,145 @@
+:root {
+  --ink: #050505;
+  --ink-2: #111111;
+  --ink-3: #1B1B1B;
+  --line: #2A2A2A;
+  --paper: #F6F2E9;
+  --signal-yellow: #F5F000;
+  --hot-pink: #FF00A8;
+  --electric-cyan: #00D9FF;
+  --acid-green: #21ED62;
+  --electric-blue: #087CF4;
+  --warning-orange: #FF6438;
+  --muted-grey: #929292;
+  --danger-red: #FF2A2A;
+}
+
+/* Fluid Typography Hierarchy from design.md §4 */
+.text-display-xxl {
+  font-family: 'Anton', Impact, 'Arial Black', sans-serif;
+  font-size: clamp(4.75rem, 19vw, 17rem);
+  line-height: 0.85;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.text-display-xl {
+  font-family: 'Anton', Impact, 'Arial Black', sans-serif;
+  font-size: clamp(3.25rem, 10vw, 9.5rem);
+  line-height: 0.88;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.text-display-l {
+  font-family: 'Anton', Impact, 'Arial Black', sans-serif;
+  font-size: clamp(2.25rem, 6vw, 5.25rem);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.text-display-m {
+  font-family: 'Anton', Impact, 'Arial Black', sans-serif;
+  font-size: clamp(1.75rem, 3.8vw, 3.1rem);
+  line-height: 0.92;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+}
+
+.text-score-xl {
+  font-family: 'DM Mono', ui-monospace, monospace;
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.text-label-mono {
+  font-family: 'DM Mono', ui-monospace, monospace;
+  font-size: 0.75rem;
+  line-height: 1.25;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Outlined stroke display text */
+.text-stroke-yellow {
+  -webkit-text-stroke: 2px var(--signal-yellow);
+  color: transparent;
+}
+.text-stroke-cyan {
+  -webkit-text-stroke: 2px var(--electric-cyan);
+  color: transparent;
+}
+.text-stroke-paper {
+  -webkit-text-stroke: 1.5px var(--paper);
+  color: transparent;
+}
+
+/* Hard focus rings per design.md §14b & §19 */
+*:focus-visible {
+  outline: 3px solid var(--signal-yellow);
+  outline-offset: 2px;
+}
+
+.focus-ink:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* Disabled hatch pattern per design.md §14b */
+.bg-disabled-hatch {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.04) 0px,
+    rgba(255, 255, 255, 0.04) 6px,
+    transparent 6px,
+    transparent 12px
+  );
+}
+
+/* Hazard stripe pattern */
+.bg-hazard-stripe {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #050505 0px,
+    #050505 12px,
+    #FF6438 12px,
+    #FF6438 24px
+  );
+}
+
+.bg-hazard-yellow {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #050505 0px,
+    #050505 10px,
+    #F5F000 10px,
+    #F5F000 20px
+  );
+}
+
+/* Halftone dot pattern for collage & generated art */
+.bg-halftone {
+  background-image: radial-gradient(rgba(246, 242, 233, 0.16) 1.5px, transparent 1.5px);
+  background-size: 10px 10px;
+}
+
+.bg-halftone-dark {
+  background-image: radial-gradient(rgba(5, 5, 5, 0.28) 2px, transparent 2px);
+  background-size: 10px 10px;
+}
+
+/* Chamfer clip-path optional corner */
+.clip-chamfer {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 14px) 0,
+    100% 14px,
+    100% 100%,
+    14px 100%,
+    0 calc(100% - 14px)
+  );
+}
+
